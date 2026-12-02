@@ -1,3 +1,4 @@
+
 name: Build APK
 
 on:
@@ -18,7 +19,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Grant execute permission
         run: chmod +x gradlew
